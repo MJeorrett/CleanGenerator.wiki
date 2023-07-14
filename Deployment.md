@@ -2,7 +2,8 @@ This is how you can deploy CleanGenerator to nuget. Only authorised users can do
 
 ## Build
 
-Run `dotnet pack` from the root of the repo. This will generate a `.nupkg` file in the `./CleanGenerator/nupkg` folder.
+1. Update the version number by modifying the `Version` property in the `CleanGenerator.csproj` file.
+2. Run `dotnet pack` from the root of the repo. This will generate a `.nupkg` file in the `./CleanGenerator/nupkg` folder.
 
 ## Deploy
 
